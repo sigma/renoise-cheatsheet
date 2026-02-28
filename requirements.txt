@@ -1,0 +1,14 @@
+# No external dependencies required
+# This project uses only Python standard library (stdlib)
+#
+# Minimum Python version: 3.7+
+#
+# Standard library modules used:
+# - xml.etree.ElementTree (XML parsing)
+# - pathlib (file path handling)
+# - argparse (command-line interface)
+# - json (JSON serialization)
+# - datetime (timestamps)
+# - re (regular expressions)
+# - shutil (file operations)
+# - sys (system functions)
